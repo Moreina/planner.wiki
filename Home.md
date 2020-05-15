@@ -1,0 +1,1 @@
+[Known Issues/Bugs & General Feedback](https://github.com/Moreina/planner/wiki/Feedback-for-Skill-Planner)
